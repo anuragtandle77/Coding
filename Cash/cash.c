@@ -32,7 +32,7 @@ int main(void)
     
     sumChange = quarters + dimes + nickels + pennies;
     
-    printf("dextahh%i\n", sumChange);
+    printf("%i\n", sumChange);
     
     
 
