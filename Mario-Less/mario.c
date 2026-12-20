@@ -2,29 +2,32 @@
 #include <stdio.h>
 
 
-void rows(int bricks)
-{
-    for (int i = 0; i < bricks; i++)
-    {
-        printf("#");
-    }
-    printf("\n");
-}
+
+
 int main()
 {
-    int height;
+    int height, row, columns, spaces;
     do{
         
         height = get_int("Height: ");
         
     }
-    while (height<0);
-    for (int i = 0; i < height; i++)
+    while (height<1 || height > 8);
+    
+    for (row = 0; row < height; row++)
     {
-        // printf("   ");
-        rows(i + 1);
+        for (spaces = 0; spaces < height - row - 1; spaces++)
+        {
+            printf(" ");
+            
+        }
+        for (columns = 0; columns <= row; columns++)
+        {
+            printf("#");
+        }
+        printf("\n");
         
     }
-    
+
 }
 
